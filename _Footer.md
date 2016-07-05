@@ -1,1 +1,1 @@
-Nice footer there!
+[Summercamp ](http://summercamp.it.dh-karlsruhe.de) | Developed by Marc Vornetran & Philipp Schemel
