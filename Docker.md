@@ -8,8 +8,8 @@
 3. `docker run -it -p 80:80 marc1404/dhbw-summercamp`
 4. Änderungen an `.env` vornehmen
 5. `nano .env`
-6. Pusher Keys eintragen
-7. *Optional:* Bugsnag Keys eintragen
+6. [Pusher](https://pusher.com/) Keys eintragen
+7. *Optional:* [Bugsnag](https://bugsnag.com/) Keys eintragen
 8. `localhost` im Browser öffnen
 
 ## Standardzugang
