@@ -13,8 +13,8 @@
 8. `localhost` im Browser öffnen
 
 ## Standardzugang
-Benutzername: `Do not forget to delete me`
-Passwort: `password`
+**Benutzername:** `Do not forget to delete me`  
+**Passwort:** `password`
 
 ## URLs
 * [Frontend](http://localhost)
