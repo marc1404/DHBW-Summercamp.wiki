@@ -12,6 +12,10 @@
 7. *Optional:* Bugsnag Keys eintragen
 8. `localhost` im Browser öffnen
 
+## Standardzugang
+Benutzername: `Do not forget to delete me`
+Passwort: `password`
+
 ## URLs
 * [Frontend](http://localhost)
 * [Backend](http://localhost/admin)
