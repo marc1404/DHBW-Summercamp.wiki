@@ -11,3 +11,7 @@
 6. Pusher Keys eintragen
 7. *Optional:* Bugsnag Keys eintragen
 8. `localhost` im Browser öffnen
+
+## URLs
+* [Frontend](http://localhost)
+* [Backend](http://localhost/admin)
